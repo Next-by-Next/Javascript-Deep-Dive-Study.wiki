@@ -8,7 +8,8 @@
 
 ---
 
-### 📚 [공부한 내용 보러가기→](https://github.com/woowacourse-pre/Javascript-Deep-Dive-Study/tree/main/docs)
+**📚 [공부한 내용 보러가기→](https://github.com/woowacourse-pre/Javascript-Deep-Dive-Study/tree/main/docs)**    
+
 
 ![image](https://user-images.githubusercontent.com/76567238/204139061-a7735816-bc1e-4eae-991a-1a67e39b91e2.png)
 
